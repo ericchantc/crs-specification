@@ -106,6 +106,7 @@ Two PCT international patent applications are pending (filed 2026). This specifi
 
 ## Author
 
-**E Chan**
-ORCID: https://orcid.org/0009-0009-8249-7623
-contact@vacra.ai
+**E Chan**  
+ORCID: https://orcid.org/0009-0009-8249-7623  
+contact@vacra.ai  
+Website: https://vacra.ai/
