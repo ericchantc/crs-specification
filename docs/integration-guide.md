@@ -2,22 +2,24 @@
 
 This guide describes an unfinished draft. Nothing in it gives permission to implement or pilot CRS, and the example record below is illustrative: its values are invented.
 
-A CRS attestation record is a JSON document conforming to [`crs-v0.1-schema.json`](../crs-v0.1-schema.json). The deploying institution compiles fields F1 to F10 after a calibration measurement period, and an independent third-party attester completes F11 to F13. CRS v0.1 defines no signing mechanism. How records are distributed is outside the scope of CRS v0.1.
+A CRS attestation record is a JSON document conforming to [`crs-v0.1-schema.json`](../crs-v0.1-schema.json). The deploying institution compiles the measurement and disclosure fields (`agent_did` through `reattestation_event_log`) after a calibration measurement period, and an independent third-party attester completes the governance fields (`attester_did`, `attestation_date`, `regulatory_jurisdiction`). The schema contains no signature property, and the distribution of records is outside the scope of CRS v0.1.
 
 ## Attestation lifecycle
 
 ```
 1. MEASURE     Deploying institution collects prediction/outcome pairs
                over the reporting period (a 90-calendar-day period is preferred).
-               Computes CR (F5), FPR (F6), ECE (F7), human_review_rate (F8).
+               Computes the calibration rate (CR), false positive rate (FPR),
+               expected calibration error (ECE) and human_review_rate.
 
-2. ATTEST      An independent third party reviews the measurements
-               and completes F11 to F13 (attester DID, attestation date,
-               jurisdictions).
+2. ATTEST      An independent third party reviews the measurements and
+               completes the attester DID, attestation date and
+               jurisdiction fields.
 
 3. DELIVER     The completed record is provided to the party that asked for it.
                Whoever relies on a record computes the compliance state
-               from F5 and F7 (docs/compliance-states.md).
+               from calibration_rate and expected_calibration_error
+               (docs/compliance-states.md).
 
 4. RE-ATTEST   A re-attestation trigger starts a new cycle. The windows in
                docs/compliance-states.md are the author's proposal.
@@ -51,6 +53,6 @@ Compliance state for this record: **COMPLIANT** (CR = 0.87 >= 0.80; ECE = 0.032 
 
 ## DID infrastructure
 
-Both `agent_did` (F1) and `deployer_did` (in F4) use W3C Decentralized Identifiers (DIDs). The schema checks the DID format only; it does not resolve DIDs.
+Both `agent_did` and `deployer_did` (inside `system_scope`) use W3C Decentralized Identifiers (DIDs). The schema checks the DID format only; it does not resolve DIDs.
 
 DID specification: https://www.w3.org/TR/did-core/
