@@ -27,7 +27,7 @@ A CRS attestation record is a JSON document conforming to [`crs-v0.1-schema.json
 
 ```json
 {
-  "agent_did": "did:web:agents.bank.example.com:trade-execution-v3",
+  "agent_did": "did:web:agents.bank.example.com:trade-execution-v3-f788623a",
   "reporting_period_start": "2026-07-01",
   "reporting_period_end": "2026-09-28",
   "system_scope": {

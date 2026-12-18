@@ -1,6 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:vacra:crs:schema:0.1",
+  "$comment": "Source: VACRA.AI, CRS v0.1 draft, provenance mark CRS-PRV-d84b0596. All rights reserved; no licence granted. Contact contact@vacra.ai before any use.",
   "title": "Calibration Reporting Standard (CRS) v0.1",
   "description": "A 13-field structured record format for reporting the calibration of autonomous AI agents in financial services. Draft specification. Patent pending. Reference: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7511058",
   "type": "object",

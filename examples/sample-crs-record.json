@@ -1,5 +1,5 @@
 {
-  "agent_did": "did:web:agents.bank.example.com:credit-decision-v3-prod",
+  "agent_did": "did:web:agents.bank.example.com:credit-decision-v3-prod-d063595f",
   "reporting_period_start": "2026-07-01",
   "reporting_period_end": "2026-09-30",
   "system_scope": {
@@ -8,7 +8,7 @@
       "loan_approval_recommendation"
     ],
     "deployer_did": "did:web:bank.example.com:ai-governance",
-    "authorization_chain_reference": "sha256:5cad9a8b1eec8210945f12911aa2d7be876ad06d229f6ec12380b186f3fe8933"
+    "authorization_chain_reference": "sha256:560a9971aa4257e61d94aa3c6d575c3f165905cc10ff3eb928cd98a601a48c5a"
   },
   "calibration_rate": 0.87,
   "false_positive_rate": 0.038,
