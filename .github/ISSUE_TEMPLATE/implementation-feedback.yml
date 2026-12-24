@@ -1,7 +1,7 @@
 name: Review Feedback
 description: Share feedback from reviewing or evaluating CRS
 title: "[REVIEW] "
-labels: ["implementation"]
+labels: ["review"]
 body:
   - type: markdown
     attributes:
@@ -11,7 +11,7 @@ body:
     attributes:
       label: Review context
       options:
-        - Production AI system (financial services)
+        - Financial services
         - Research / academic evaluation
         - Insurance / underwriting tooling
         - Regulatory / compliance tooling
