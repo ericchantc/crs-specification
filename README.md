@@ -15,13 +15,14 @@ A 13-field structured record format for reporting the calibration of autonomous 
 
 ## The Problem
 
-When an autonomous AI agent makes a consequential financial decision, such as approving a loan, executing a trade or flagging fraud, there is currently no standard format for recording that the agent was calibrated, by whom, and under whose authorisation.
+When an autonomous AI agent makes a consequential financial decision, such as approving a loan, executing a trade or flagging fraud, none of the public documents listed below defines a format for recording that the agent was calibrated, by whom, and under whose authorisation.
 
 The public documents below do not define a calibration reporting format for autonomous AI agents:
 
 - SR 26-2 (Fed/FDIC/OCC, April 2026) explicitly excluded agentic AI from its scope
 - The FCA Mills Review (July 2026) recommended that the FCA consider leading the development of a trusted framework for AI agent participation in financial services (priority recommendation 5)
-- MAS FEAT Principles (2018) set out fairness, ethics, accountability and transparency principles for AI in financial services but did not specify a standardised attestation format for agentic AI systems; FEAT predates agentic AI and later MAS material has not been assessed here
+- MAS FEAT Principles (2018) set out fairness, ethics, accountability and transparency principles for AI in financial services but did not specify a standardised attestation format for agentic AI systems
+- MAS Guidelines on Artificial Intelligence Risk Management (7 October 2026) do not define a calibration reporting format
 - The EU AI Act (Regulation (EU) 2024/1689) requires high-risk AI systems to technically allow automatic recording of events (Article 12(1)) but defines no calibration attestation format
 
 CRS is a proposed answer to that question.
@@ -57,8 +58,8 @@ A CRS attestation record is a structured document, compiled by the deploying ins
 | Field | Description |
 |---|---|
 | 11. `attester_did` | W3C DID of the independent third-party attester |
-| 12. `attestation_date` | Date the attestation was generated |
-| 13. `regulatory_jurisdiction` | Jurisdiction(s) under which the attestation is issued |
+| 12. `attestation_date` | Date the attester completed the record |
+| 13. `regulatory_jurisdiction` | Jurisdiction tags named in the record; listing a body does not mean it has reviewed, recognised or accepted CRS |
 
 Compliance determination (COMPLIANT / REQUIRES_REMEDIATION / MANDATORY_RECALIBRATION) is derived from fields 5 and 7 and not stored; it is computed at evaluation time. When several conditions hold, the most severe state applies (MANDATORY_RECALIBRATION > REQUIRES_REMEDIATION > COMPLIANT); see `docs/compliance-states.md`.
 

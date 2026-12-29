@@ -5,7 +5,7 @@ labels: ["threshold-review"]
 body:
   - type: markdown
     attributes:
-      value: "Issues are public. Do not post confidential or personal data."
+      value: "Issues are public. Do not post confidential or personal data. Comments may be used to revise the draft without obligation or compensation. Comments are treated as non-confidential; send no confidential information or proposals that you regard as your own invention."
   - type: dropdown
     id: threshold
     attributes:

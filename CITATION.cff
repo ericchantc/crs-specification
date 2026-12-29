@@ -9,13 +9,4 @@ authors:
     orcid: https://orcid.org/0009-0009-8249-7623
     email: contact@vacra.ai
 version: "0.1.0"
-preferred-citation:
-  type: unpublished
-  authors:
-    - family-names: Chan
-      given-names: E
-      orcid: https://orcid.org/0009-0009-8249-7623
-  title: "Post-Consultation Position Paper: Attribution Infrastructure for Autonomous Financial Agents"
-  year: 2026
-  notes: "SSRN Working Paper 7511058"
-  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7511058
+url: "https://vacra.ai/crs/"

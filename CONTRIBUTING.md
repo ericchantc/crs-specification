@@ -23,6 +23,8 @@ All threshold values (CR >= 0.80, ECE < 0.05 / 0.10) are the author's proposal a
 
 ## IP notice
 
+Comments may be used to revise the draft without obligation or compensation. Comments are treated as non-confidential; send no confidential information or proposals that you regard as your own invention.
+
 All rights are reserved and no licence is granted (see LICENSE). Pull requests are not accepted; send comments through issues or to contact@vacra.ai. Two PCT international patent applications are pending (filed 2026). See [PATENTS.md](PATENTS.md) for the patent notice.
 
 ## Contact

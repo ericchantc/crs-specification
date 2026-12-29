@@ -23,7 +23,7 @@
   "properties": {
     "agent_did": {
       "type": "string",
-      "description": "Field 1: W3C Decentralized Identifier (DID) of the AI agent. Binds this attestation record to a specific agent identifier. Format: did:<method>:<identifier>.",
+      "description": "Field 1: W3C Decentralized Identifier (DID) of the AI agent. Names the agent the record is about. Format: did:<method>:<identifier>.",
       "pattern": "^did:[a-z0-9]+:[^\\s]+$",
       "examples": [
         "did:web:agents.bank.example.com:credit-decision-v3"
@@ -199,7 +199,7 @@
     },
     "attester_did": {
       "type": "string",
-      "description": "Field 11: W3C DID of the independent third-party attester issuing this attestation. The attester must be independent of the deploying institution; no accreditation scheme exists under CRS v0.1. Separates the deploying institution from the attesting authority.",
+      "description": "Field 11: W3C DID of the independent third-party attester issuing this attestation. The attester must be independent of the deploying institution; no accreditation scheme exists under CRS v0.1.",
       "pattern": "^did:[a-z0-9]+:[^\\s]+$",
       "examples": [
         "did:web:example.com:attestation-authority"
@@ -215,7 +215,7 @@
     },
     "regulatory_jurisdiction": {
       "type": "array",
-      "description": "Field 13: Regulatory jurisdiction(s) under which this attestation is issued. Multiple jurisdictions supported for cross-border deployments.",
+      "description": "Field 13: Jurisdiction tags named in the record. Multiple tags supported for cross-border deployments. The values are identifiers only; listing a body does not mean it has reviewed, recognised or accepted CRS.",
       "items": {
         "type": "string",
         "enum": [
