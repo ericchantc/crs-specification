@@ -12,9 +12,11 @@ A CRS attestation record is a JSON document conforming to [`crs-v0.1-schema.json
                Computes the calibration rate (CR), false positive rate (FPR),
                expected calibration error (ECE) and human_review_rate.
 
-2. ATTEST      An independent third party reviews the measurements and
+2. ATTEST      An independent third party
                completes the attester DID, attestation date and
                jurisdiction fields.
+               v0.1 defines no procedure by which the attester recomputes or checks the fields the deploying
+               institution fills in.
 
 3. DELIVER     The completed record is provided to the party that asked for it.
                Whoever relies on a record computes the compliance state

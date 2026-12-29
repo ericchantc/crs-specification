@@ -64,9 +64,9 @@ Compliance determination (COMPLIANT / REQUIRES_REMEDIATION / MANDATORY_RECALIBRA
 
 ---
 
-## Possible Uses
+## Adoption and Limits
 
-A CRS record is designed so that other parties could choose to reference it, for example insurers assessing AI agent liability or supervisors reviewing model risk. To the author's knowledge, no insurer or supervisor has adopted CRS. A CRS record is not evidence of insurability, regulatory compliance or capital treatment.
+To the author's knowledge, no insurer or supervisor has adopted CRS. A CRS record is not evidence of insurability, regulatory compliance or capital treatment.
 
 ---
 
